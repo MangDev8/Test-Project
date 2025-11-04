@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mang-Dev8</title>
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Navbar Atas -->
+  <nav>
+    <div class="logo-wrapper">
+      <!-- Tambahkan logo di sini kalau mau -->
+      <!-- <img src="logo.png" alt="Logo" class="logo" /> -->
+      <h2 class="logo-text">Mang-Dev8</h2>
+    </div>
+
+    <!-- Menu Icon untuk toggle sidebar -->
+    <div id="menu-icon" class="menu-icon">
+      <i data-feather="align-right"></i>
+    </div>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="hidden">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="post.html">Postingan</a></li>
+      <li><a href="#">Media</a></li>
+    </ul>
+  </aside>
+
+  <!-- Konten Utama -->
+  <main>
+    <div id="post-container">
+      <!-- Postingan akan ditampilkan di sini -->
+    </div>
+  </main>
+
+  <!-- Script menampilkan posting -->
+
+
+  <!-- Feather Icon Init -->
+  <script>
+    feather.replace();
+    
+        // Sidebar toggle
+    const menuIcon = document.getElementById("menu-icon");
+    const sidebar = document.getElementById("sidebar");
+    menuIcon.addEventListener("click", () => sidebar.classList.toggle("hidden"));
+  </script>
+
+  <!-- Script utama -->
+  <script src="main.js"></script>
+</body>
+</html>
